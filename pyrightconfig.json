@@ -1,0 +1,5 @@
+{
+  "venvPath": ".",
+  "venv": "reinkpy-venv",
+  "exclude": ["epson_print_conf", "reinkpy-venv"]
+}
